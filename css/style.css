@@ -822,3 +822,1305 @@ body:has(.chat) .result-link:hover {
         padding: 11px 14px;
     }
 }
+
+/* ============================================
+   ZAVYALOVA ENGLISH SCHOOL
+   CHRISTMAS EDITORIAL 2026
+   Elegant • Minimal • Festive
+============================================ */
+
+:root {
+    --bg: #f7f6f0;
+    --paper: #fffefa;
+    --dark: #202820;
+    --dark2: #29372d;
+    --accent: #315b43;
+    --accent-light: #e8eee7;
+    --gray: #777d73;
+    --line: #e8e7dd;
+
+    --christmas-red: #9b4548;
+    --christmas-gold: #b99a61;
+    --christmas-green: #315b43;
+}
+
+/* GENERAL */
+
+body {
+    background: var(--bg);
+    color: var(--dark);
+}
+
+::selection {
+    background: var(--christmas-green);
+    color: white;
+}
+
+/* HEADER */
+
+header {
+    background: rgba(249,248,242,.94);
+    border-bottom: 1px solid #e7e4d9;
+    box-shadow: 0 5px 25px rgba(36,49,37,.025);
+}
+
+.logo::after {
+    color: var(--christmas-green);
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--christmas-green);
+}
+
+nav a::after {
+    background: var(--christmas-gold);
+}
+
+/* HERO — CHRISTMAS EDITORIAL */
+
+.hero {
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(185,154,97,.12),
+            transparent 32%
+        ),
+        linear-gradient(
+            125deg,
+            #1e2b23,
+            #293d30 65%,
+            #25342a
+        );
+    position: relative;
+    overflow: hidden;
+}
+
+/* Elegant decorative circles */
+
+.hero::after {
+    border-color: rgba(210,190,145,.32);
+    box-shadow:
+        0 0 0 45px rgba(210,190,145,.035),
+        0 0 0 90px rgba(210,190,145,.02);
+}
+
+/* Snow-like detail */
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+        radial-gradient(circle, rgba(255,255,255,.65) 1px, transparent 1.7px),
+        radial-gradient(circle, rgba(255,255,255,.35) 1px, transparent 1.7px);
+    background-size: 75px 75px, 115px 115px;
+    background-position: 10px 15px, 45px 35px;
+    opacity: .23;
+    pointer-events: none;
+}
+
+.hero h1 {
+    color: #fffdf6;
+}
+
+.hero p {
+    color: #d2d8cf;
+}
+
+/* HERO BUTTON */
+
+.btn {
+    background: var(--christmas-green);
+    border-color: var(--christmas-green);
+    color: white;
+}
+
+.btn:hover {
+    background: transparent;
+    color: #315b43;
+    border-color: var(--christmas-green);
+    box-shadow: 0 12px 30px rgba(49,91,67,.12);
+}
+
+/* INNER PAGE BANNER */
+
+.page-banner {
+    background:
+        radial-gradient(
+            circle at 90% 20%,
+            rgba(185,154,97,.12),
+            transparent 35%
+        ),
+        linear-gradient(120deg,#202e25,#304335);
+}
+
+.page-banner::after {
+    color: rgba(185,154,97,.09);
+}
+
+.page-banner h1 {
+    color: #fffdf7;
+}
+
+.page-banner p {
+    color: #d1d8cf;
+}
+
+/* SECTION HEADINGS */
+
+.section h2 {
+    color: #263329;
+}
+
+/* CARDS */
+
+.card {
+    background: #fffefa;
+    border-color: #e8e7dd;
+}
+
+.card::before {
+    background: #e8eee7;
+}
+
+.card:hover {
+    border-color: rgba(49,91,67,.4);
+    box-shadow: 0 22px 50px rgba(39,61,44,.075);
+}
+
+.card h2 {
+    color: var(--christmas-green);
+}
+
+/* FORMS */
+
+form {
+    background: #fffefa;
+    border-color: #e8e7dd;
+    box-shadow: 0 22px 65px rgba(39,61,44,.055);
+}
+
+input,
+select,
+textarea {
+    background: #f7f6f0;
+    border-color: #e7e5da;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--christmas-green);
+    box-shadow: 0 0 0 4px rgba(49,91,67,.09);
+}
+
+/* FOOTER */
+
+footer {
+    background: #202c23;
+}
+
+footer::after {
+    color: rgba(255,255,255,.025);
+}
+
+footer a {
+    color: #cbb27d;
+}
+
+/* AI PAGE ACCENTS */
+
+:root {
+    --ai-accent: #315b43;
+    --ai-dark: #202820;
+    --ai-cream: #f7f6f0;
+}
+
+body:has(.chat) .avatar {
+    background: linear-gradient(135deg,#315b43,#66836a);
+    box-shadow: 0 6px 18px rgba(49,91,67,.2);
+}
+
+body:has(.chat) .option:hover {
+    background: #315b43;
+    border-color: #315b43;
+}
+
+body:has(.chat) .side {
+    background:
+        radial-gradient(circle at 100% 0%,rgba(185,154,97,.15),transparent 45%),
+        #202c23;
+}
+
+body:has(.chat) .step span {
+    background: rgba(185,154,97,.16);
+    color: #d7bd86;
+}
+
+body:has(.chat) .result-card {
+    border-left-color: #315b43;
+}
+
+body:has(.chat) .result-link {
+    background: #315b43;
+    box-shadow: 0 8px 20px rgba(49,91,67,.2);
+}
+
+body:has(.chat) .result-link:hover {
+    background: #243f2e;
+}
+
+/* ============================================
+   SUBTLE CHRISTMAS DETAILS
+============================================ */
+
+/* Small golden accent under headings */
+
+.section h2::after {
+    content: "";
+    display: block;
+    width: 48px;
+    height: 2px;
+    margin-top: 18px;
+    background: linear-gradient(
+        90deg,
+        #315b43,
+        #b99a61
+    );
+}
+
+/* Elegant card hover */
+
+.card {
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+/* Christmas atmosphere for page backgrounds */
+
+.page-banner {
+    isolation: isolate;
+}
+
+.page-banner::before {
+    content: "✦";
+    position: absolute;
+    right: 18%;
+    top: 22%;
+    color: rgba(220,199,151,.45);
+    font-size: 23px;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Elegant small details */
+
+.card h3 {
+    color: #263329;
+}
+
+#formMessage {
+    color: var(--christmas-green);
+}
+
+/* MOBILE */
+
+@media(max-width:650px) {
+    .hero {
+        background:
+            radial-gradient(
+                circle at 90% 15%,
+                rgba(185,154,97,.13),
+                transparent 35%
+            ),
+            linear-gradient(145deg,#1e2b23,#304335);
+    }
+
+    .page-banner::before {
+        right: 12%;
+        top: 15%;
+    }
+
+    .section h2::after {
+        margin-top: 13px;
+    }
+}
+
+/* Respect reduced motion */
+
+@media(prefers-reduced-motion:reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* ============================================
+   ZAVYALOVA ENGLISH SCHOOL
+   CHRISTMAS PREMIUM 2026
+   Elegant Winter Edition
+============================================ */
+
+:root {
+    --bg: #f6f6f0;
+    --paper: #fffefa;
+    --dark: #202b23;
+    --dark2: #293a30;
+    --accent: #315b43;
+    --accent-light: #e8eee7;
+    --gray: #747c73;
+    --line: #e7e8df;
+
+    --christmas-green: #315b43;
+    --christmas-red: #98494c;
+    --christmas-gold: #c1a36d;
+}
+
+/* BASE */
+
+body {
+    background: var(--bg);
+    color: var(--dark);
+}
+
+::selection {
+    background: var(--christmas-green);
+    color: white;
+}
+
+/* HEADER */
+
+header {
+    background: rgba(248,248,242,.94);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 5px 25px rgba(32,43,35,.035);
+}
+
+.logo::after {
+    color: var(--christmas-green);
+}
+
+nav a {
+    transition: color .25s ease;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--christmas-green);
+}
+
+nav a::after {
+    background: var(--christmas-gold);
+}
+
+/* HERO */
+
+.hero {
+    background:
+        radial-gradient(
+            ellipse at 82% 18%,
+            rgba(193,163,109,.18),
+            transparent 32%
+        ),
+        linear-gradient(
+            125deg,
+            #1c2b22 0%,
+            #294333 55%,
+            #203328 100%
+        );
+    isolation: isolate;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+        radial-gradient(circle,rgba(255,255,255,.8) 1px,transparent 1.8px),
+        radial-gradient(circle,rgba(255,255,255,.45) 1px,transparent 1.8px);
+    background-size: 83px 83px, 137px 137px;
+    background-position: 12px 18px, 55px 65px;
+    opacity: .17;
+    pointer-events: none;
+}
+
+.hero::after {
+    border-color: rgba(193,163,109,.35);
+    box-shadow:
+        0 0 0 45px rgba(193,163,109,.045),
+        0 0 0 90px rgba(193,163,109,.025);
+}
+
+.hero h1 {
+    color: #fffdf7;
+}
+
+.hero p {
+    color: #d1d9d0;
+}
+
+/* PAGE BANNER */
+
+.page-banner {
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(193,163,109,.17),
+            transparent 35%
+        ),
+        linear-gradient(125deg,#1e2c23,#304637);
+    isolation: isolate;
+}
+
+.page-banner::after {
+    color: rgba(193,163,109,.085);
+}
+
+.page-banner::before {
+    content: "✦";
+    position: absolute;
+    right: 19%;
+    top: 22%;
+    color: rgba(220,199,151,.55);
+    font-size: 25px;
+    pointer-events: none;
+}
+
+.page-banner h1 {
+    color: #fffdf7;
+}
+
+.page-banner p {
+    color: #d2d9d0;
+}
+
+/* SECTIONS */
+
+.section h2 {
+    color: #26372c;
+}
+
+.section > p {
+    color: var(--gray);
+}
+
+/* CARDS */
+
+.card {
+    background: #fffefa;
+    border: 1px solid #e7e8df;
+    box-shadow: 0 8px 25px rgba(32,43,35,.025);
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
+}
+
+.card::before {
+    background: #e8eee7;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(49,91,67,.4);
+    box-shadow: 0 23px 50px rgba(32,55,39,.09);
+}
+
+.card h3 {
+    color: #26372c;
+}
+
+.card p {
+    color: #747c73;
+}
+
+.card h2 {
+    color: var(--christmas-green);
+}
+
+/* BUTTONS */
+
+.btn {
+    background: var(--christmas-green);
+    border-color: var(--christmas-green);
+    color: white;
+    box-shadow: 0 8px 22px rgba(49,91,67,.13);
+}
+
+.btn:hover {
+    background: transparent;
+    color: var(--christmas-green);
+    border-color: var(--christmas-green);
+    box-shadow: 0 12px 28px rgba(49,91,67,.12);
+}
+
+/* FORMS */
+
+form {
+    background: #fffefa;
+    border-color: #e7e8df;
+    box-shadow: 0 22px 60px rgba(32,43,35,.055);
+}
+
+form label {
+    color: #29372d;
+}
+
+input,
+select,
+textarea {
+    background: #f7f7f1;
+    border-color: #e6e7de;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    background: white;
+    border-color: var(--christmas-green);
+    box-shadow: 0 0 0 4px rgba(49,91,67,.09);
+}
+
+#formMessage {
+    color: var(--christmas-green);
+}
+
+/* FOOTER */
+
+footer {
+    background:
+        radial-gradient(circle at 90% 0%,rgba(193,163,109,.12),transparent 35%),
+        #1d2a21;
+}
+
+footer a {
+    color: #d0b47c;
+}
+
+footer p {
+    color: #b7c0b6;
+}
+
+/* AI ASSISTANT */
+
+:root {
+    --ai-accent: #315b43;
+    --ai-dark: #202b23;
+    --ai-cream: #f6f6f0;
+}
+
+body:has(.chat) {
+    background: var(--ai-cream);
+}
+
+body:has(.chat) .chat {
+    background: #fffefa;
+    border-color: #e7e8df;
+    box-shadow: 0 25px 70px rgba(32,43,35,.07);
+}
+
+body:has(.chat) .chat-head {
+    background: #fffefa;
+    border-color: #e7e8df;
+}
+
+body:has(.chat) .avatar {
+    background: linear-gradient(135deg,#315b43,#66836a);
+    box-shadow: 0 6px 18px rgba(49,91,67,.2);
+}
+
+body:has(.chat) .messages {
+    background: linear-gradient(180deg,#fffefa,#f8f8f2);
+}
+
+body:has(.chat) .bot {
+    background: #edf1e9;
+    color: #263329;
+}
+
+body:has(.chat) .user {
+    background: #26372c;
+    color: white;
+}
+
+body:has(.chat) .option:hover {
+    background: var(--christmas-green);
+    border-color: var(--christmas-green);
+    color: white;
+}
+
+body:has(.chat) .side {
+    background:
+        radial-gradient(circle at 100% 0%,rgba(193,163,109,.17),transparent 45%),
+        #202e24;
+}
+
+body:has(.chat) .step span {
+    background: rgba(193,163,109,.16);
+    color: #d9bf8a;
+}
+
+body:has(.chat) .result-card {
+    border-left-color: var(--christmas-green);
+    background: #fffefa;
+}
+
+body:has(.chat) .result-link {
+    background: var(--christmas-green);
+    box-shadow: 0 8px 20px rgba(49,91,67,.2);
+}
+
+body:has(.chat) .result-link:hover {
+    background: #243f2e;
+}
+
+/* SUBTLE WINTER DETAILS */
+
+.hero,
+.page-banner {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero > div,
+.page-banner h1,
+.page-banner p {
+    position: relative;
+    z-index: 2;
+}
+
+.card,
+form,
+.chat {
+    border-radius: 22px;
+}
+
+/* MOBILE */
+
+@media(max-width:650px) {
+    .hero {
+        background:
+            radial-gradient(circle at 90% 15%,rgba(193,163,109,.13),transparent 35%),
+            linear-gradient(145deg,#1e2b23,#304637);
+    }
+
+    .page-banner::before {
+        right: 12%;
+        top: 15%;
+    }
+
+    .section h2 {
+        color: #26372c;
+    }
+
+    body:has(.chat) .messages {
+        min-height: 280px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media(prefers-reduced-motion:reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* ============================================
+   CHRISTMAS DECORATIONS 2026
+   GARLAND + FALLING SNOW + SNOWFLAKES
+============================================ */
+
+/* ГИРЛЯНДА В ШАПКЕ */
+
+header {
+    position: sticky;
+    top: 0;
+    padding-top: 28px;
+    overflow: visible;
+    isolation: isolate;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 25px;
+    z-index: 3;
+    pointer-events: none;
+
+    background-image:
+        radial-gradient(circle, #e85b57 0 3px, transparent 4px),
+        radial-gradient(circle, #e8c56d 0 3px, transparent 4px),
+        radial-gradient(circle, #6fa77a 0 3px, transparent 4px),
+        radial-gradient(circle, #e8c56d 0 3px, transparent 4px),
+        radial-gradient(circle, #e85b57 0 3px, transparent 4px),
+        linear-gradient(180deg, transparent 0 7px, #8b9b78 7px 8px, transparent 9px);
+
+    background-size:
+        110px 25px,
+        110px 25px,
+        110px 25px,
+        110px 25px,
+        110px 25px,
+        100% 12px;
+
+    background-position:
+        0 8px,
+        27px 13px,
+        55px 9px,
+        82px 14px,
+        105px 8px,
+        center top;
+
+    background-repeat: repeat-x;
+    filter: drop-shadow(0 2px 5px rgba(193,163,109,.2));
+}
+
+/* ЛЁГКОЕ СВЕЧЕНИЕ ЛАМПОЧЕК */
+
+@keyframes garlandGlow {
+    0%, 100% {
+        opacity: .85;
+        filter: brightness(1);
+    }
+    50% {
+        opacity: 1;
+        filter: brightness(1.3);
+    }
+}
+
+header::before {
+    animation: garlandGlow 3s ease-in-out infinite;
+}
+
+/* ПАДАЮЩИЙ МЕЛКИЙ СНЕГ */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: -100px 0 0;
+    z-index: 9998;
+    pointer-events: none;
+
+    background-image:
+        radial-gradient(2px 2px at 20px 30px, white 99%, transparent),
+        radial-gradient(2px 2px at 80px 90px, white 99%, transparent),
+        radial-gradient(3px 3px at 150px 160px, white 99%, transparent),
+        radial-gradient(2px 2px at 220px 40px, white 99%, transparent),
+        radial-gradient(2px 2px at 300px 120px, white 99%, transparent),
+        radial-gradient(3px 3px at 370px 200px, white 99%, transparent);
+
+    background-size: 400px 300px;
+    opacity: .65;
+    animation: snowFall 16s linear infinite;
+}
+
+/* КРУПНЫЕ СНЕЖИНКИ */
+
+body::after {
+    content: "❄";
+    position: fixed;
+    top: -50px;
+    left: 0;
+    z-index: 9999;
+    pointer-events: none;
+
+    color: rgba(255,255,255,.8);
+    font-size: 15px;
+
+    text-shadow:
+        10vw 18vh 0 rgba(255,255,255,.75),
+        22vw 45vh 0 rgba(255,255,255,.65),
+        38vw 12vh 0 rgba(255,255,255,.8),
+        51vw 70vh 0 rgba(255,255,255,.7),
+        67vw 30vh 0 rgba(255,255,255,.8),
+        79vw 55vh 0 rgba(255,255,255,.65),
+        92vw 15vh 0 rgba(255,255,255,.75),
+        15vw 85vh 0 rgba(255,255,255,.7),
+        45vw 92vh 0 rgba(255,255,255,.8),
+        85vw 90vh 0 rgba(255,255,255,.7);
+
+    animation: flakesFall 24s linear infinite;
+}
+
+@keyframes snowFall {
+    from {
+        background-position: 0 -100px;
+    }
+    to {
+        background-position: 100px 900px;
+    }
+}
+
+@keyframes flakesFall {
+    from {
+        transform: translateY(-10vh) translateX(0) rotate(0deg);
+    }
+    to {
+        transform: translateY(110vh) translateX(35px) rotate(180deg);
+    }
+}
+
+/* ЧТОБЫ СНЕГ НЕ МЕШАЛ НА ТЕЛЕФОНЕ */
+
+@media(max-width: 650px) {
+    header {
+        padding-top: 27px;
+    }
+
+    body::before {
+        opacity: .45;
+    }
+
+    body::after {
+        font-size: 12px;
+        text-shadow:
+            15vw 20vh 0 white,
+            45vw 50vh 0 rgba(255,255,255,.7),
+            75vw 15vh 0 white,
+            90vw 80vh 0 rgba(255,255,255,.7);
+    }
+}
+
+/* ОТКЛЮЧЕНИЕ АНИМАЦИИ ПРИ НЕОБХОДИМОСТИ */
+
+@media(prefers-reduced-motion: reduce) {
+    header::before,
+    body::before,
+    body::after {
+        animation: none !important;
+    }
+}
+
+/* ============================================
+   ZAVYALOVA ENGLISH SCHOOL
+   DARK CHRISTMAS PREMIUM 2026
+   Deep Green • Graphite • Gold
+============================================ */
+
+:root {
+    --bg: #111a15;
+    --paper: #1b2820;
+    --dark: #f0f0e8;
+    --dark2: #25372b;
+    --accent: #b99a61;
+    --accent-light: #304537;
+    --gray: #b0b9ad;
+    --line: #344338;
+
+    --christmas-green: #315b43;
+    --christmas-red: #a64d50;
+    --christmas-gold: #c6a96f;
+}
+
+/* ОСНОВА */
+
+html {
+    background: #111a15;
+}
+
+body {
+    background:
+        radial-gradient(ellipse at 50% 0%, #20372a 0%, transparent 50%),
+        #111a15 !important;
+    color: #f0f0e8 !important;
+}
+
+::selection {
+    background: #b99a61;
+    color: #111a15;
+}
+
+/* ШАПКА */
+
+header {
+    background: rgba(17,26,21,.94) !important;
+    border-bottom: 1px solid #354438 !important;
+    box-shadow: 0 8px 30px rgba(0,0,0,.2);
+}
+
+.logo {
+    color: #f4f1e8 !important;
+}
+
+.logo::after {
+    color: #c6a96f !important;
+}
+
+nav a {
+    color: #c1c9bd !important;
+}
+
+nav a:hover,
+nav a.active {
+    color: #d2b77e !important;
+}
+
+nav a::after {
+    background: #c6a96f !important;
+}
+
+/* ГЛАВНЫЙ ЭКРАН */
+
+.hero {
+    background:
+        radial-gradient(circle at 85% 20%,rgba(198,169,111,.12),transparent 32%),
+        linear-gradient(130deg,#101b14,#1e3527 60%,#14251a) !important;
+    color: #f7f4eb !important;
+}
+
+.hero h1 {
+    color: #fffdf5 !important;
+}
+
+.hero p {
+    color: #c2cbbf !important;
+}
+
+.hero::after {
+    border-color: rgba(198,169,111,.35) !important;
+}
+
+/* ВНУТРЕННИЕ СТРАНИЦЫ */
+
+.page-banner {
+    background:
+        radial-gradient(circle at 85% 15%,rgba(198,169,111,.13),transparent 35%),
+        linear-gradient(130deg,#142119,#263b2c) !important;
+}
+
+.page-banner h1 {
+    color: #fffdf5 !important;
+}
+
+.page-banner p {
+    color: #c3cbbf !important;
+}
+
+/* СЕКЦИИ */
+
+.section {
+    background: #111a15 !important;
+    color: #f0f0e8 !important;
+}
+
+.section[style*="white"] {
+    background: #111a15 !important;
+}
+
+.section h2 {
+    color: #f1eee4 !important;
+}
+
+.section > p {
+    color: #aeb9ad !important;
+}
+
+/* КАРТОЧКИ */
+
+.card {
+    background:
+        linear-gradient(145deg,#1d2b22,#17231b) !important;
+    border: 1px solid #35473a !important;
+    box-shadow: 0 12px 35px rgba(0,0,0,.17) !important;
+}
+
+.card::before {
+    background: rgba(198,169,111,.13) !important;
+}
+
+.card h3 {
+    color: #f0eee5 !important;
+}
+
+.card p {
+    color: #b2bcb0 !important;
+}
+
+.card h2 {
+    color: #d0b477 !important;
+}
+
+.card:hover {
+    border-color: #b99a61 !important;
+    box-shadow: 0 22px 50px rgba(0,0,0,.3) !important;
+}
+
+/* КНОПКИ */
+
+.btn {
+    background: linear-gradient(135deg,#315b43,#3e7051) !important;
+    border-color: #52775b !important;
+    color: #fff !important;
+    box-shadow: 0 8px 25px rgba(49,91,67,.22);
+}
+
+.btn:hover {
+    background: transparent !important;
+    color: #d2b77e !important;
+    border-color: #c6a96f !important;
+}
+
+/* ФОРМЫ */
+
+form {
+    background: #1b2920 !important;
+    border: 1px solid #394b3d !important;
+    box-shadow: 0 20px 55px rgba(0,0,0,.22) !important;
+}
+
+form label {
+    color: #e6e8dc !important;
+}
+
+input,
+select,
+textarea {
+    background: #121e17 !important;
+    color: #f1f0e8 !important;
+    border: 1px solid #3b4d40 !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #849187 !important;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    background: #17251c !important;
+    border-color: #c1a36d !important;
+    box-shadow: 0 0 0 4px rgba(193,163,109,.1) !important;
+}
+
+select option {
+    background: #17251c;
+    color: #f1f0e8;
+}
+
+#formMessage {
+    color: #d0b477 !important;
+}
+
+/* ПОДВАЛ */
+
+footer {
+    background:
+        radial-gradient(circle at 90% 0%,rgba(198,169,111,.09),transparent 35%),
+        #0b120e !important;
+    border-top: 1px solid #2c3b30;
+}
+
+footer h2 {
+    color: #f3efe4 !important;
+}
+
+footer p {
+    color: #9da99d !important;
+}
+
+footer a {
+    color: #d0b477 !important;
+}
+
+/* AI ПОМОЩНИК */
+
+body:has(.chat) {
+    background: #111a15 !important;
+}
+
+body:has(.chat) main {
+    color: #f0f0e8;
+}
+
+body:has(.chat) main h1 {
+    color: #f4f0e6;
+}
+
+body:has(.chat) main h1 span {
+    color: #d0b477;
+}
+
+body:has(.chat) main > .eyebrow {
+    color: #c6a96f;
+}
+
+body:has(.chat) .chat {
+    background: #1b2920 !important;
+    border: 1px solid #35473a !important;
+    box-shadow: 0 25px 70px rgba(0,0,0,.25);
+}
+
+body:has(.chat) .chat-head {
+    background: #1b2920 !important;
+    border-bottom: 1px solid #35473a !important;
+}
+
+body:has(.chat) .chat-head h3,
+body:has(.chat) .chat-head p {
+    color: #eeeade;
+}
+
+body:has(.chat) .messages {
+    background: #142018 !important;
+}
+
+body:has(.chat) .bot {
+    background: #26392c !important;
+    color: #e9eee5 !important;
+}
+
+body:has(.chat) .user {
+    background: #315b43 !important;
+    color: white !important;
+}
+
+body:has(.chat) .options {
+    background: #1b2920 !important;
+}
+
+body:has(.chat) .option {
+    background: #223329 !important;
+    color: #e7eadd !important;
+    border-color: #405442 !important;
+}
+
+body:has(.chat) .option:hover {
+    background: #315b43 !important;
+    border-color: #b99a61 !important;
+}
+
+body:has(.chat) .side {
+    background:
+        radial-gradient(circle at 100% 0%,rgba(198,169,111,.13),transparent 45%),
+        #17251b !important;
+    border: 1px solid #35473a;
+}
+
+body:has(.chat) .side h3 {
+    color: #f0eee4;
+}
+
+body:has(.chat) .step {
+    color: #c1c9bd;
+    border-color: #394b3d;
+}
+
+body:has(.chat) .step span {
+    background: rgba(198,169,111,.15);
+    color: #d5bd88;
+}
+
+body:has(.chat) .result-title,
+body:has(.chat) .result-card strong {
+    color: #f0eee4 !important;
+}
+
+body:has(.chat) .result-card {
+    background: #223329 !important;
+    border-color: #405442 !important;
+    border-left-color: #c6a96f !important;
+}
+
+body:has(.chat) .result-link {
+    background: #315b43 !important;
+    color: white !important;
+}
+
+/* ДЕКОРАТИВНЫЕ ЗОЛОТЫЕ ЛИНИИ */
+
+.section h2::after {
+    background: linear-gradient(90deg,#315b43,#c6a96f) !important;
+}
+
+/* ССЫЛКИ */
+
+main a:not(.btn),
+.section a:not(.btn) {
+    color: #d0b477;
+}
+
+/* МОБИЛЬНАЯ ВЕРСИЯ */
+
+@media(max-width:650px) {
+    body {
+        background: #111a15 !important;
+    }
+
+    .section {
+        background: #111a15 !important;
+    }
+
+    .card {
+        background: #1b2920 !important;
+    }
+
+    form {
+        padding: 25px 20px;
+    }
+}
+
+/* ПЛАВНОСТЬ */
+
+.card,
+.btn,
+input,
+select,
+textarea,
+.chat {
+    transition: .3s ease;
+}
+
+/* =====================================
+   ZAVYALOVA — PREMIUM CHRISTMAS GARLAND
+===================================== */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+}
+
+/* Одна гирлянда вдоль верхней части баннера */
+.hero::after {
+    content: "";
+    position: absolute;
+    z-index: 5;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 105px;
+    pointer-events: none;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 110' preserveAspectRatio='none'%3E%3Cpath d='M0 13 C180 95 300 95 450 35 S720 5 850 48 S1120 100 1280 35 S1480 5 1600 35' fill='none' stroke='%23c5a96b' stroke-width='2' opacity='.85'/%3E%3Cg fill='%23f5d98b' stroke='%23d5b66d' stroke-width='1'%3E%3Ccircle cx='85' cy='42' r='5'/%3E%3Ccircle cx='205' cy='76' r='5'/%3E%3Ccircle cx='335' cy='70' r='5'/%3E%3Ccircle cx='465' cy='30' r='5'/%3E%3Ccircle cx='600' cy='22' r='5'/%3E%3Ccircle cx='735' cy='28' r='5'/%3E%3Ccircle cx='875' cy='54' r='5'/%3E%3Ccircle cx='1015' cy='75' r='5'/%3E%3Ccircle cx='1150' cy='70' r='5'/%3E%3Ccircle cx='1290' cy='32' r='5'/%3E%3Ccircle cx='1430' cy='17' r='5'/%3E%3Ccircle cx='1540' cy='27' r='5'/%3E%3C/g%3E%3Cg fill='%23ffe8a8' opacity='.7'%3E%3Ccircle cx='85' cy='42' r='10'/%3E%3Ccircle cx='205' cy='76' r='10'/%3E%3Ccircle cx='335' cy='70' r='10'/%3E%3Ccircle cx='465' cy='30' r='10'/%3E%3Ccircle cx='600' cy='22' r='10'/%3E%3Ccircle cx='735' cy='28' r='10'/%3E%3Ccircle cx='875' cy='54' r='10'/%3E%3Ccircle cx='1015' cy='75' r='10'/%3E%3Ccircle cx='1150' cy='70' r='10'/%3E%3Ccircle cx='1290' cy='32' r='10'/%3E%3Ccircle cx='1430' cy='17' r='10'/%3E%3Ccircle cx='1540' cy='27' r='10'/%3E%3C/g%3E%3C/svg%3E");
+
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    filter: drop-shadow(0 0 5px rgba(255, 218, 140, .35));
+    opacity: .95;
+}
+
+/* На телефонах */
+@media (max-width: 600px) {
+    .hero::after {
+        height: 65px;
+        opacity: .8;
+    }
+}
