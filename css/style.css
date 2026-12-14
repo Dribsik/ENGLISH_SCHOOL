@@ -1,0 +1,824 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@500;600;700;800&display=swap');
+
+/* ======================================
+   ZAVYALOVA ENGLISH SCHOOL
+   EDITORIAL PREMIUM 2026
+====================================== */
+
+:root {
+    --bg: #f8f7f2;
+    --paper: #ffffff;
+    --dark: #171816;
+    --dark2: #252722;
+    --accent: #ed6548;
+    --accent-light: #ffddd2;
+    --gray: #777971;
+    --line: #e9e8e1;
+    --radius: 22px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
+body {
+    background: var(--bg);
+    color: var(--dark);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+::selection {
+    background: var(--accent);
+    color: white;
+}
+
+/* ======================================
+   HEADER
+====================================== */
+
+header {
+    width: 100%;
+    min-height: 88px;
+    padding: 14px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(248,247,242,.93);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: -1.7px;
+    line-height: 1.2;
+    color: var(--dark);
+    text-decoration: none;
+}
+
+.logo::after {
+    content: "ENGLISH • EDUCATION • CULTURE";
+    display: block;
+    font-size: 8px;
+    letter-spacing: 2.7px;
+    color: var(--accent);
+    margin-top: 5px;
+    font-weight: 800;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555750;
+    font-size: 12px;
+    font-weight: 700;
+    position: relative;
+    transition: .3s;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -8px;
+    left: 0;
+    background: var(--accent);
+    transition: .3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--accent);
+}
+
+nav a:hover::after,
+nav a.active::after {
+    width: 100%;
+}
+
+/* ======================================
+   MAIN HERO
+====================================== */
+
+.hero {
+    min-height: 700px;
+    padding: 110px 9%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background: var(--dark);
+    color: white;
+}
+
+.hero::before {
+    content: "HELLO.";
+    position: absolute;
+    right: -30px;
+    bottom: -110px;
+    font-size: clamp(150px, 27vw, 390px);
+    line-height: 1;
+    letter-spacing: -20px;
+    font-weight: 900;
+    color: rgba(255,255,255,.035);
+    pointer-events: none;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 440px;
+    height: 440px;
+    right: 8%;
+    top: 12%;
+    border: 1px solid rgba(237,101,72,.4);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 45px rgba(237,101,72,.035),
+        0 0 0 90px rgba(237,101,72,.025);
+    pointer-events: none;
+}
+
+.hero > div {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    max-width: 850px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 7vw, 90px);
+    line-height: 1.06;
+    font-weight: 600;
+    letter-spacing: -2px;
+}
+
+.hero p {
+    max-width: 550px;
+    margin-top: 28px;
+    color: #c4c5be;
+    font-size: 16px;
+    line-height: 2;
+}
+
+/* ======================================
+   INNER PAGE HERO
+====================================== */
+
+.page-banner {
+    min-height: 370px;
+    padding: 90px 9%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    background: var(--dark);
+    color: white;
+}
+
+.page-banner::after {
+    content: "Z";
+    position: absolute;
+    right: 8%;
+    top: -120px;
+    font-family: 'Playfair Display', serif;
+    font-size: 520px;
+    line-height: 1;
+    color: rgba(237,101,72,.09);
+    pointer-events: none;
+}
+
+.page-banner h1 {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 7vw, 82px);
+    line-height: 1.1;
+    font-weight: 600;
+}
+
+.page-banner p {
+    position: relative;
+    z-index: 2;
+    color: #c6c7bf;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+/* ======================================
+   SECTIONS
+====================================== */
+
+.section {
+    padding: 105px 9%;
+}
+
+.section h2 {
+    max-width: 850px;
+    color: var(--dark);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 5vw, 59px);
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -1px;
+    margin-bottom: 25px;
+}
+
+.section > p {
+    max-width: 720px;
+    color: var(--gray);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.section[style*="white"] {
+    background: #fff !important;
+}
+
+/* ======================================
+   CARDS
+====================================== */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.card {
+    position: relative;
+    min-height: 220px;
+    padding: 36px;
+    overflow: hidden;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    transition: .4s cubic-bezier(.2,.8,.2,1);
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    top: -32px;
+    right: -32px;
+    border-radius: 50%;
+    background: var(--accent-light);
+    transition: .4s;
+}
+
+.card:hover {
+    transform: translateY(-9px);
+    border-color: rgba(237,101,72,.45);
+    box-shadow: 0 25px 55px rgba(30,30,25,.08);
+}
+
+.card:hover::before {
+    transform: scale(2.2);
+    opacity: .6;
+}
+
+.card h3 {
+    position: relative;
+    z-index: 1;
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--dark);
+    margin-bottom: 17px;
+}
+
+.card p {
+    position: relative;
+    z-index: 1;
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 9px;
+}
+
+.card h2 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 25px;
+    color: var(--accent);
+    margin: 15px 0;
+}
+
+/* ======================================
+   BUTTONS
+====================================== */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px 29px;
+    margin-top: 25px;
+    border-radius: 50px;
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: white;
+    text-decoration: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    transition: .3s;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: transparent;
+    color: var(--accent);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(237,101,72,.12);
+}
+
+/* ======================================
+   FORMS
+====================================== */
+
+form {
+    width: 100%;
+    max-width: 700px;
+    padding: 45px;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 25px;
+    box-shadow: 0 25px 70px rgba(30,30,25,.06);
+}
+
+form label {
+    display: block;
+    color: var(--dark);
+    font-size: 13px;
+    font-weight: 800;
+    margin: 16px 0 8px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 17px 19px;
+    margin-bottom: 12px;
+    background: #f8f7f2;
+    border: 1px solid #e9e8e1;
+    border-radius: 12px;
+    color: var(--dark);
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: .3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    background: white;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 4px rgba(237,101,72,.09);
+}
+
+textarea {
+    min-height: 145px;
+    resize: vertical;
+}
+
+form button {
+    margin-top: 15px;
+}
+
+#formMessage {
+    color: var(--accent);
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+/* ======================================
+   FOOTER
+====================================== */
+
+footer {
+    padding: 75px 9%;
+    background: #171816;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+footer::after {
+    content: "ZAVYALOVA";
+    position: absolute;
+    right: -20px;
+    bottom: -80px;
+    font-size: clamp(80px, 15vw, 200px);
+    font-weight: 900;
+    letter-spacing: -10px;
+    color: rgba(255,255,255,.025);
+    pointer-events: none;
+}
+
+footer h2 {
+    position: relative;
+    z-index: 1;
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    font-weight: 600;
+}
+
+footer p {
+    position: relative;
+    z-index: 1;
+    color: #aaa99f;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+footer a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+/* ======================================
+   ANIMATIONS
+====================================== */
+
+@keyframes rise {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero h1,
+.hero p,
+.hero .btn,
+.page-banner h1,
+.page-banner p {
+    animation: rise .8s ease both;
+}
+
+.hero p,
+.page-banner p {
+    animation-delay: .15s;
+}
+
+/* ======================================
+   MOBILE
+====================================== */
+
+@media(max-width: 1050px) {
+    header {
+        padding: 20px 5%;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 17px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media(max-width: 650px) {
+    header {
+        padding: 17px 15px;
+    }
+
+    nav {
+        gap: 12px 15px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 570px;
+        padding: 75px 7%;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero::after {
+        right: -180px;
+        top: 30%;
+    }
+
+    .page-banner {
+        min-height: 290px;
+        padding: 70px 7%;
+    }
+
+    .page-banner h1 {
+        font-size: 46px;
+    }
+
+    .section {
+        padding: 75px 6%;
+    }
+
+    .section h2 {
+        font-size: 38px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .card {
+        padding: 29px;
+    }
+
+    form {
+        padding: 25px 20px;
+    }
+
+    footer {
+        padding: 55px 7%;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* =================================
+   ZAVYALOVA AI — PREMIUM DESIGN
+================================= */
+
+:root {
+    --ai-accent: #ed6548;
+    --ai-dark: #171816;
+    --ai-cream: #f8f7f2;
+}
+
+/* Общая страница AI */
+body:has(.chat) {
+    background: var(--ai-cream);
+}
+
+/* Заголовок */
+body:has(.chat) main > .eyebrow {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--ai-accent);
+    font-weight: 800;
+}
+
+body:has(.chat) main h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    letter-spacing: -2px;
+    line-height: 1.05;
+}
+
+body:has(.chat) main h1 span {
+    color: var(--ai-accent);
+}
+
+/* Карточка чата */
+body:has(.chat) .chat {
+    border: 1px solid #e8e5dc;
+    border-radius: 24px;
+    background: #fff;
+    box-shadow: 0 25px 70px rgba(23,24,22,.07);
+    overflow: hidden;
+    transition: .3s;
+}
+
+body:has(.chat) .chat:hover {
+    box-shadow: 0 30px 85px rgba(23,24,22,.11);
+}
+
+/* Шапка чата */
+body:has(.chat) .chat-head {
+    padding: 24px 27px;
+    background: white;
+    border-bottom: 1px solid #eeeae3;
+}
+
+body:has(.chat) .avatar {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg,#ed6548,#f59a7e);
+    box-shadow: 0 6px 18px #ed654850;
+    font-size: 21px;
+}
+
+/* Сообщения */
+body:has(.chat) .messages {
+    padding: 28px;
+    gap: 18px;
+    background: linear-gradient(180deg,#fff,#fcfbf8);
+}
+
+body:has(.chat) .message {
+    font-size: 14px;
+    line-height: 1.8;
+    padding: 16px 19px;
+    animation: aiMessage .35s ease;
+}
+
+body:has(.chat) .bot {
+    background: #f3f1eb;
+    color: #24251f;
+    border-radius: 17px 17px 17px 4px;
+}
+
+body:has(.chat) .user {
+    background: #171816;
+    color: white;
+    border-radius: 17px 17px 4px 17px;
+}
+
+/* Кнопки ответов */
+body:has(.chat) .options {
+    padding: 5px 27px 27px;
+    background: white;
+    gap: 11px;
+}
+
+body:has(.chat) .option {
+    padding: 12px 19px;
+    border: 1px solid #e7e3db;
+    background: white;
+    color: #22231f;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: all .25s ease;
+}
+
+body:has(.chat) .option:hover {
+    background: var(--ai-accent);
+    color: white;
+    border-color: var(--ai-accent);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px #ed654830;
+}
+
+/* Кнопка перезапуска */
+body:has(.chat) .restart {
+    margin-top: 0;
+    font-weight: 700;
+    transition: .2s;
+}
+
+body:has(.chat) .restart:hover {
+    color: #b83d25;
+    transform: translateX(4px);
+}
+
+/* Правая информационная карточка */
+body:has(.chat) .side {
+    background:
+        radial-gradient(circle at 100% 0%,#ed654830,transparent 45%),
+        #171816;
+    border-radius: 23px;
+    padding: 32px 28px;
+    box-shadow: 0 20px 50px #17181620;
+}
+
+body:has(.chat) .side h3 {
+    font-size: 29px;
+    line-height: 1.25;
+}
+
+body:has(.chat) .step {
+    padding: 11px 0;
+    border-bottom: 1px solid #ffffff15;
+    font-size: 13px;
+}
+
+body:has(.chat) .step span {
+    background: #ed654825;
+    color: #ff9279;
+    width: 34px;
+    height: 34px;
+}
+
+/* Результат рекомендации */
+body:has(.chat) .result-title {
+    color: #171816;
+    font-size: 28px;
+}
+
+body:has(.chat) .result-card {
+    border: 1px solid #eee8df;
+    border-left: 4px solid var(--ai-accent);
+    border-radius: 14px;
+    background: #fff;
+    padding: 21px;
+    margin: 15px 0;
+}
+
+body:has(.chat) .result-card strong {
+    font-size: 20px;
+    color: #171816;
+}
+
+body:has(.chat) .result-link {
+    background: var(--ai-accent);
+    padding: 14px 23px;
+    border-radius: 50px;
+    box-shadow: 0 8px 20px #ed654830;
+    transition: .25s;
+}
+
+body:has(.chat) .result-link:hover {
+    background: #d94e32;
+    transform: translateY(-3px);
+}
+
+/* Анимация */
+@keyframes aiMessage {
+    from {
+        opacity: 0;
+        transform: translateY(9px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Адаптация */
+@media(max-width:800px) {
+    body:has(.chat) main {
+        margin: 35px auto;
+    }
+
+    body:has(.chat) main h1 {
+        letter-spacing: -1px;
+    }
+
+    body:has(.chat) .layout {
+        gap: 20px;
+    }
+
+    body:has(.chat) .messages {
+        min-height: 280px;
+        padding: 19px;
+    }
+
+    body:has(.chat) .options {
+        padding: 5px 19px 22px;
+    }
+
+    body:has(.chat) .side {
+        padding: 25px;
+    }
+}
+
+@media(max-width:480px) {
+    body:has(.chat) .message {
+        max-width: 100%;
+        font-size: 13px;
+    }
+
+    body:has(.chat) .option {
+        font-size: 12px;
+        padding: 11px 14px;
+    }
+}

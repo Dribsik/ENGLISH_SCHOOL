@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Запис — Zavyalova English School</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">ZAVYALOVA.</a>
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="about.html">Про школу</a>
+        <a href="courses.html">Курси</a>
+        <a href="teachers.html">Викладачі</a>
+        <a href="pricing.html">Ціни</a>
+        <a href="reviews.html">Відгуки</a>
+        <a href="contacts.html">Контакти</a>
+    </nav>
+</header>
+
+<section class="page-banner">
+    <h1>Запис на навчання</h1>
+    <p>Почніть свій шлях до англійської вже сьогодні.</p>
+</section>
+
+<section class="section">
+
+    <h2>Залишити заявку</h2>
+
+    <p>
+        Заповніть форму, і ми зможемо зв'язатися
+        з вами для обговорення навчання.
+    </p>
+
+    <form id="registrationForm">
+
+        <label>Ваше ім'я</label>
+        <input
+            type="text"
+            name="name"
+            placeholder="Введіть ваше ім'я"
+            required
+        >
+
+        <label>Номер телефону</label>
+        <input
+            type="tel"
+            name="phone"
+            placeholder="+380 XX XXX XX XX"
+            required
+        >
+
+        <label>Ваш Email</label>
+        <input
+            type="email"
+            name="email"
+            placeholder="example@gmail.com"
+        >
+
+        <label>Оберіть курс</label>
+        <select name="course" required>
+            <option value="">Оберіть напрямок</option>
+            <option>English for Beginners</option>
+            <option>Elementary English</option>
+            <option>Intermediate English</option>
+            <option>English Speaking Club</option>
+            <option>English for Kids</option>
+            <option>Individual Lessons</option>
+        </select>
+
+        <label>Зручний спосіб зв'язку</label>
+        <select name="contact" required>
+            <option value="">Оберіть спосіб зв'язку</option>
+            <option>Телефонний дзвінок</option>
+            <option>Telegram</option>
+            <option>Viber</option>
+            <option>Email</option>
+        </select>
+
+        <label>Ваше повідомлення</label>
+        <textarea
+            name="message"
+            placeholder="Розкажіть про свої цілі..."
+        ></textarea>
+
+        <button type="submit" class="btn">
+            Надіслати заявку →
+        </button>
+
+        <p id="formMessage"></p>
+
+    </form>
+
+</section>
+
+<footer>
+    <h2>ZAVYALOVA.</h2>
+    <p>Founder — Юлія Зав'ялова</p>
+    <p>© 2026 All rights reserved.</p>
+</footer>
+
+<script>
+document.getElementById("registrationForm")
+.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    document.getElementById("formMessage").textContent =
+        "Дякуємо! Форма заповнена. Для надсилання заявки потрібно підключити сервер або сервіс форм.";
+
+});
+</script>
+
+</body>
+</html>

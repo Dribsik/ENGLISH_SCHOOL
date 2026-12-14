@@ -1,0 +1,441 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI-помічник | ZAVYALOVA English School</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --bg:#f8f7f2;
+    --paper:#fff;
+    --dark:#171816;
+    --accent:#ed6548;
+    --muted:#777971;
+    --line:#e9e8e1;
+}
+* {box-sizing:border-box;margin:0;padding:0}
+body {
+    background:var(--bg);
+    color:var(--dark);
+    font-family:'DM Sans',sans-serif;
+    min-height:100vh;
+}
+header {
+    height:82px;
+    padding:0 7%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    border-bottom:1px solid var(--line);
+    background:var(--bg);
+}
+.logo {
+    font-size:23px;
+    font-weight:800;
+    letter-spacing:-1px;
+    color:var(--dark);
+    text-decoration:none;
+}
+.logo span {color:var(--accent)}
+.back {
+    text-decoration:none;
+    color:var(--dark);
+    font-size:14px;
+    font-weight:600;
+}
+main {
+    max-width:1100px;
+    margin:65px auto;
+    padding:0 22px;
+}
+.eyebrow {
+    color:var(--accent);
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    margin-bottom:16px;
+}
+h1 {
+    font-family:'Playfair Display',serif;
+    font-size:clamp(38px,6vw,68px);
+    line-height:1.08;
+    max-width:700px;
+    margin-bottom:18px;
+}
+h1 span {color:var(--accent)}
+.intro {
+    color:var(--muted);
+    font-size:16px;
+    line-height:1.7;
+    max-width:590px;
+}
+.layout {
+    display:grid;
+    grid-template-columns:1fr 330px;
+    gap:25px;
+    margin-top:42px;
+    align-items:start;
+}
+.chat {
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 15px 50px #1718160b;
+}
+.chat-head {
+    padding:22px 25px;
+    border-bottom:1px solid var(--line);
+    display:flex;
+    align-items:center;
+    gap:13px;
+}
+.avatar {
+    width:44px;height:44px;
+    background:var(--accent);
+    color:white;
+    border-radius:50%;
+    display:grid;
+    place-items:center;
+    font-size:20px;
+    font-weight:800;
+}
+.chat-head strong {display:block;font-size:15px}
+.chat-head small {color:#299b69;font-size:12px}
+.messages {
+    padding:25px;
+    min-height:300px;
+    max-height:470px;
+    overflow-y:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+.message {
+    max-width:88%;
+    padding:15px 17px;
+    border-radius:15px;
+    font-size:14px;
+    line-height:1.65;
+    white-space:pre-line;
+}
+.bot {
+    align-self:flex-start;
+    background:#f4f3ee;
+    border-bottom-left-radius:4px;
+}
+.user {
+    align-self:flex-end;
+    background:var(--dark);
+    color:white;
+    border-bottom-right-radius:4px;
+}
+.options {
+    padding:0 25px 25px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:9px;
+}
+.option {
+    border:1px solid var(--line);
+    background:white;
+    color:var(--dark);
+    border-radius:30px;
+    padding:11px 16px;
+    font-family:inherit;
+    font-size:13px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.2s;
+}
+.option:hover {
+    background:var(--accent);
+    border-color:var(--accent);
+    color:white;
+    transform:translateY(-2px);
+}
+.side {
+    background:var(--dark);
+    color:white;
+    padding:27px;
+    border-radius:20px;
+}
+.side h3 {
+    font-family:'Playfair Display',serif;
+    font-size:25px;
+    margin-bottom:15px;
+}
+.side p {
+    color:#c3c4bd;
+    font-size:13px;
+    line-height:1.8;
+    margin-bottom:22px;
+}
+.step {
+    display:flex;
+    gap:12px;
+    align-items:center;
+    margin:17px 0;
+    font-size:13px;
+    color:#e7e7e1;
+}
+.step span {
+    width:27px;height:27px;
+    flex-shrink:0;
+    display:grid;
+    place-items:center;
+    background:#ffffff18;
+    border-radius:50%;
+    color:#ff987f;
+    font-weight:800;
+}
+.restart {
+    margin:0 25px 23px;
+    border:0;
+    background:none;
+    color:var(--accent);
+    font:600 13px 'DM Sans';
+    cursor:pointer;
+}
+.result-title {
+    font-family:'Playfair Display',serif;
+    font-size:25px;
+    margin-bottom:10px;
+}
+.result-card {
+    background:white;
+    border:1px solid var(--line);
+    border-left:4px solid var(--accent);
+    padding:17px;
+    border-radius:12px;
+    margin-top:12px;
+}
+.result-card strong {font-size:16px}
+.result-card p {
+    color:var(--muted);
+    font-size:13px;
+    line-height:1.6;
+    margin-top:7px;
+}
+.result-link {
+    display:inline-block;
+    margin-top:15px;
+    background:var(--accent);
+    color:white;
+    text-decoration:none;
+    padding:13px 19px;
+    border-radius:30px;
+    font-size:13px;
+    font-weight:700;
+}
+footer {
+    text-align:center;
+    color:var(--muted);
+    font-size:12px;
+    padding:30px 15px;
+}
+@media(max-width:800px) {
+    .layout {grid-template-columns:1fr}
+    main {margin:40px auto}
+    header {padding:0 20px}
+    .side {order:2}
+}
+</style>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">ZAVYALOVA<span>.</span></a>
+    <a href="index.html" class="back">← На головну</a>
+</header>
+
+<main>
+    <div class="eyebrow">SMART COURSE SELECTOR</div>
+    <h1>Знайдемо твій <span>ідеальний</span> курс англійської.</h1>
+    <p class="intro">
+        Відповідай на кілька простих запитань. Наш AI-помічник
+        допоможе визначити, який формат навчання найкраще
+        відповідає твоїм цілям.
+    </p>
+
+    <div class="layout">
+        <section class="chat">
+            <div class="chat-head">
+                <div class="avatar">Z</div>
+                <div>
+                    <strong>ZAVYALOVA AI</strong>
+                    <small>● Помічник онлайн</small>
+                </div>
+            </div>
+
+            <div class="messages" id="messages">
+                <div class="message bot">
+                    Привіт! 👋 Я AI-помічник Zavyalova English School.
+
+                    Допоможу тобі обрати курс англійської. Для початку скажи, для кого шукаємо навчання?
+                </div>
+            </div>
+
+            <div class="options" id="options">
+                <button class="option" onclick="answer('Для себе', 'age', 'Для себе')">Для себе</button>
+                <button class="option" onclick="answer('Для дитини', 'age', 'Для дитини')">Для дитини</button>
+            </div>
+
+            <button class="restart" onclick="restart()">↻ Почати спочатку</button>
+        </section>
+
+        <aside class="side">
+            <h3>Твій шлях до англійської.</h3>
+            <p>Ми підберемо навчання, яке відповідатиме твоєму рівню та цілям.</p>
+
+            <div class="step"><span>01</span> Визначимо, для кого курс</div>
+            <div class="step"><span>02</span> Дізнаємося твій рівень</div>
+            <div class="step"><span>03</span> З'ясуємо твою мету</div>
+            <div class="step"><span>04</span> Підберемо курс</div>
+        </aside>
+    </div>
+</main>
+
+<footer>
+    ZAVYALOVA ENGLISH SCHOOL · Learn with confidence.
+</footer>
+
+<script>
+const messages = document.getElementById('messages');
+const options = document.getElementById('options');
+
+let answers = {};
+
+function addMessage(text, type) {
+    const div = document.createElement('div');
+    div.className = 'message ' + type;
+    div.textContent = text;
+    messages.appendChild(div);
+    messages.scrollTop = messages.scrollHeight;
+}
+
+function showOptions(items) {
+    options.innerHTML = '';
+    items.forEach(item => {
+        const button = document.createElement('button');
+        button.className = 'option';
+        button.textContent = item.label;
+        button.onclick = () => answer(item.value, item.step, item.label);
+        options.appendChild(button);
+    });
+}
+
+function answer(value, step, label) {
+    addMessage(label, 'user');
+    answers[step] = value;
+
+    if (step === 'age') {
+        addMessage('Чудово! Скільки років учню?', 'bot');
+        showOptions([
+            {label:'До 6 років',value:'До 6',step:'level'},
+            {label:'6–12 років',value:'6–12',step:'level'},
+            {label:'13–17 років',value:'13–17',step:'level'},
+            {label:'18+ років',value:'18+',step:'level'}
+        ]);
+    }
+
+    else if (step === 'level') {
+        addMessage('Який зараз рівень англійської?', 'bot');
+        showOptions([
+            {label:'Зовсім не знаю',value:'Початківець',step:'goal'},
+            {label:'Знаю базові слова',value:'Базовий',step:'goal'},
+            {label:'Можу спілкуватися',value:'Середній',step:'goal'},
+            {label:'Добре володію',value:'Високий',step:'goal'},
+            {label:'Не знаю свій рівень',value:'Не визначено',step:'goal'}
+        ]);
+    }
+
+    else if (step === 'goal') {
+        addMessage('Яка твоя головна мета навчання?', 'bot');
+        showOptions([
+            {label:'Розмовляти вільно',value:'Розмовна англійська',step:'format'},
+            {label:'Навчання та школа',value:'Навчання',step:'format'},
+            {label:'Робота та кар’єра',value:'Робота',step:'format'},
+            {label:'Подорожі',value:'Подорожі',step:'format'},
+            {label:'Англійська для дитини',value:'Дитяча англійська',step:'format'}
+        ]);
+    }
+
+    else if (step === 'format') {
+        addMessage('Який формат занять тобі більше підходить?', 'bot');
+        showOptions([
+            {label:'Індивідуальні заняття',value:'Індивідуально',step:'finish'},
+            {label:'Навчання в групі',value:'Група',step:'finish'},
+            {label:'Speaking Club',value:'Speaking Club',step:'finish'},
+            {label:'Поки не знаю',value:'Не визначився',step:'finish'}
+        ]);
+    }
+
+    else if (step === 'finish') {
+        showResult();
+    }
+}
+
+function showResult() {
+    options.innerHTML = '';
+    addMessage('Дякую! Аналізую твої відповіді та підбираю найкращий варіант... ✨', 'bot');
+
+    let course = 'Individual Lessons';
+    let description = 'Індивідуальні заняття допоможуть навчатися у власному темпі та зосередитися на особистих цілях.';
+
+    if (answers.age === 'До 6' || answers.age === '6–12' || answers.age === '13–17' || answers.goal === 'Дитяча англійська') {
+        course = 'English for Kids';
+        description = 'Програма для дітей та підлітків із цікавими завданнями, практикою та поступовим розвитком мовних навичок.';
+    } else if (answers.format === 'Speaking Club' || answers.goal === 'Розмовна англійська') {
+        course = 'Speaking Club';
+        description = 'Практика живого спілкування, нова лексика та можливість подолати мовний бар’єр.';
+    } else if (answers.level === 'Початківець' || answers.level === 'Базовий') {
+        course = 'English for Beginners';
+        description = 'Почни з основ: граматика, словниковий запас, вимова та перші впевнені розмови англійською.';
+    } else if (answers.level === 'Середній' || answers.level === 'Високий') {
+        course = 'Intermediate English';
+        description = 'Розвивай навички спілкування, розширюй словниковий запас та вдосконалюй граматику.';
+    }
+
+    const result = document.createElement('div');
+    result.className = 'message bot';
+    result.style.maxWidth = '100%';
+    result.innerHTML = `
+        <div class="result-title">Твоя рекомендація 🎯</div>
+        <p>На основі твоїх відповідей рекомендуємо звернути увагу на:</p>
+        <div class="result-card">
+            <strong>${course}</strong>
+            <p>${description}</p>
+            <p><b>Твій рівень:</b> ${answers.level}</p>
+            <p><b>Твоя мета:</b> ${answers.goal}</p>
+            <p><b>Формат:</b> ${answers.format}</p>
+        </div>
+        <p style="margin-top:15px">Це попередня рекомендація. Викладач допоможе точніше визначити рівень та підібрати програму.</p>
+        <a class="result-link" href="registration.html">Записатися на консультацію →</a>
+    `;
+    messages.appendChild(result);
+    messages.scrollTop = messages.scrollHeight;
+
+    const restartButton = document.createElement('button');
+    restartButton.className = 'option';
+    restartButton.textContent = 'Підібрати інший курс';
+    restartButton.onclick = restart;
+    options.appendChild(restartButton);
+}
+
+function restart() {
+    answers = {};
+    messages.innerHTML = '';
+    addMessage('Привіт! 👋 Я AI-помічник Zavyalova English School. Допоможу підібрати курс. Для кого шукаємо навчання?', 'bot');
+    showOptions([
+        {label:'Для себе',value:'Для себе',step:'age'},
+        {label:'Для дитини',value:'Для дитини',step:'age'}
+    ]);
+}
+</script>
+</body>
+</html>
