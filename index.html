@@ -1,93 +1,610 @@
- 
+
 <!DOCTYPE html>
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Zavyalova English School — школа англійської мови. Обери свій курс та почни навчання разом із Юлією Зав'яловою.">
-    <title>Zavyalova English School</title>
+    <meta name="description" content="Zavyalova English School — школа англійської мови. Відкрийте нові можливості разом із Юлією Зав'яловою.">
+    <meta name="theme-color" content="#101b17">
+
+    <title>Zavyalova English School — Learn with confidence</title>
+
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
     <style>
+        :root {
+            --bg: #101713;
+            --surface: #18231d;
+            --surface2: #202d25;
+            --gold: #d8bd82;
+            --gold-light: #f0dfb5;
+            --text: #f4f2e9;
+            --muted: #a8b0a7;
+            --green: #a8b99b;
+            --line: rgba(216,189,130,.18);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'DM Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        a {
+            color: inherit;
+        }
+
+        /* NEW YEAR GARLAND */
+
+        .garland {
+            height: 30px;
+            position: relative;
+            z-index: 10;
+            background:
+                radial-gradient(circle, #d8bd82 2px, transparent 3px)
+                0 0 / 48px 24px repeat-x;
+            opacity: .85;
+        }
+
+        .garland::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 8px;
+            height: 15px;
+            border-top: 1px solid rgba(216,189,130,.5);
+            border-radius: 50%;
+        }
+
+        /* HEADER */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            min-height: 82px;
+            padding: 0 7%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+            background: rgba(16,23,19,.94);
+            backdrop-filter: blur(18px);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .logo {
+            text-decoration: none;
+            font-size: 23px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            white-space: nowrap;
+        }
+
+        .logo span {
+            color: var(--gold);
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 23px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #c1c8bd;
+            font-size: 13px;
+            font-weight: 600;
+            transition: .25s;
+            white-space: nowrap;
+        }
+
+        nav a:hover {
+            color: var(--gold);
+        }
+
+        nav .cabinet-link {
+            color: var(--gold);
+            border: 1px solid var(--line);
+            padding: 11px 17px;
+            border-radius: 30px;
+        }
+
+        .menu-toggle {
+            display: none;
+            border: 1px solid var(--line);
+            color: var(--gold);
+            background: var(--surface);
+            border-radius: 10px;
+            padding: 9px 13px;
+            font-size: 22px;
+            cursor: pointer;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 690px;
+            padding: 110px 9%;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            background:
+                radial-gradient(ellipse at 85% 45%, rgba(86,111,79,.22), transparent 45%),
+                linear-gradient(110deg, #101713 35%, #17251c 100%);
+        }
+
+        .hero::before {
+            content: "✦";
+            position: absolute;
+            right: 13%;
+            top: 17%;
+            color: rgba(216,189,130,.15);
+            font-size: 250px;
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 760px;
+        }
+
+        .eyebrow {
+            color: var(--gold);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 4px;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(44px, 6vw, 76px);
+            line-height: 1.12;
+            font-weight: 600;
+            max-width: 780px;
+            margin-bottom: 27px;
+        }
+
+        .hero h1 span {
+            color: var(--gold);
+        }
+
+        .hero-description {
+            max-width: 560px;
+            color: var(--muted);
+            font-size: 16px;
+            line-height: 1.9;
+            margin-bottom: 35px;
+        }
+
+        .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px 25px;
+            border-radius: 40px;
+            background: var(--gold);
+            color: #172019;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 800;
+            transition: .3s;
+        }
+
+        .btn:hover {
+            background: var(--gold-light);
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--gold);
+            border: 1px solid var(--line);
+        }
+
+        .btn-outline:hover {
+            background: var(--surface);
+            color: var(--gold-light);
+        }
+
+        .hero-note {
+            margin-top: 25px;
+            color: #89958a;
+            font-size: 12px;
+        }
+
+        /* GENERAL SECTIONS */
+
+        .section {
+            padding: 100px 8%;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin: 0 auto 55px;
+            max-width: 650px;
+        }
+
+        .section-heading .eyebrow {
+            margin-bottom: 15px;
+        }
+
+        .section-heading h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(32px, 4vw, 47px);
+            margin-bottom: 15px;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+            line-height: 1.8;
+        }
+
+        /* ADVANTAGES */
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        .card {
+            background: linear-gradient(145deg, #1c2921, #151e19);
+            border: 1px solid var(--line);
+            padding: 35px 30px;
+            border-radius: 18px;
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            border-color: rgba(216,189,130,.5);
+        }
+
+        .card-number {
+            color: var(--gold);
+            font-size: 13px;
+            letter-spacing: 2px;
+            margin-bottom: 24px;
+        }
+
+        .card h3 {
+            font-size: 19px;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: var(--muted);
+            line-height: 1.8;
+            font-size: 14px;
+        }
+
+        /* AI BLOCK */
+
         .ai-home {
-            margin: 50px auto;
-            max-width: 1100px;
-            padding: 55px;
-            background: #171816;
-            color: white;
-            border-radius: 24px;
+            max-width: 1150px;
+            margin: 20px auto 100px;
+            padding: 65px;
+            border: 1px solid var(--line);
+            border-radius: 25px;
+            background:
+                radial-gradient(circle at 90% 50%, rgba(216,189,130,.12), transparent 35%),
+                #19251e;
             display: flex;
             align-items: center;
             justify-content: space-between;
             gap: 35px;
         }
-        .ai-home-content { max-width: 650px; }
-        .ai-home .ai-label {
-            color: #ed6548;
-            font-size: 12px;
-            font-weight: 800;
-            letter-spacing: 2px;
-            margin-bottom: 18px;
+
+        .ai-home-content {
+            max-width: 650px;
         }
+
         .ai-home h2 {
             font-family: 'Playfair Display', serif;
-            font-size: clamp(30px, 4vw, 45px);
-            line-height: 1.2;
-            margin-bottom: 16px;
+            font-size: clamp(32px, 4vw, 46px);
+            margin-bottom: 18px;
         }
+
         .ai-home p {
-            color: #c3c4bd;
-            line-height: 1.8;
-            margin-bottom: 25px;
+            color: var(--muted);
+            line-height: 1.9;
+            margin-bottom: 27px;
         }
-        .ai-home .btn {
-            display: inline-block;
-            background: #ed6548;
-            color: white;
-            text-decoration: none;
-            padding: 15px 24px;
-            border-radius: 30px;
-            font-weight: 700;
-        }
+
         .ai-icon {
             width: 125px;
             height: 125px;
             flex-shrink: 0;
             display: grid;
             place-items: center;
-            border: 1px solid #ffffff30;
+            border: 1px solid rgba(216,189,130,.4);
             border-radius: 50%;
-            color: #ed6548;
-            font-size: 52px;
-            font-weight: 800;
+            color: var(--gold);
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            box-shadow: 0 0 60px rgba(216,189,130,.08);
         }
-        .hero .hero-ai-link {
-            display: inline-block;
-            margin-top: 18px;
-            color: inherit;
-            font-weight: 700;
+
+        /* FOUNDER */
+
+        .founder {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+            padding: 45px;
+            border: 1px solid var(--line);
+            border-radius: 22px;
+            background: var(--surface);
+        }
+
+        .founder-icon {
+            width: 75px;
+            height: 75px;
+            margin: 0 auto 22px;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            border: 1px solid var(--line);
+            color: var(--gold);
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+        }
+
+        .founder h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 29px;
+            margin-bottom: 15px;
+        }
+
+        .founder p {
+            color: var(--muted);
+            line-height: 1.9;
+        }
+
+        /* FINAL CTA */
+
+        .final-cta {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(180deg, #101713, #1b2920);
+        }
+
+        .final-cta h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(34px, 5vw, 52px);
+            margin-bottom: 20px;
+        }
+
+        .final-cta p {
+            color: var(--muted);
+            margin-bottom: 30px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            padding: 55px 8% 30px;
+            background: #0b100d;
+            border-top: 1px solid var(--line);
+            text-align: center;
+        }
+
+        footer h2 {
+            font-size: 25px;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        footer h2 span {
+            color: var(--gold);
+        }
+
+        footer p {
+            color: #879187;
+            font-size: 13px;
+            line-height: 2;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 22px;
+            margin: 25px 0;
+        }
+
+        .footer-links a {
+            color: var(--muted);
+            font-size: 13px;
             text-decoration: none;
-            border-bottom: 1px solid #ed6548;
-            padding-bottom: 4px;
         }
-        @media(max-width:700px) {
+
+        .footer-links a:hover {
+            color: var(--gold);
+        }
+
+        /* SNOW */
+
+        .snow {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 50;
+            opacity: .45;
+            background-image:
+                radial-gradient(2px 2px at 20px 30px, white 50%, transparent 100%),
+                radial-gradient(2px 2px at 100px 80px, white 50%, transparent 100%),
+                radial-gradient(3px 3px at 180px 150px, white 50%, transparent 100%),
+                radial-gradient(2px 2px at 250px 40px, white 50%, transparent 100%);
+            background-size: 300px 200px;
+            animation: snowfall 15s linear infinite;
+        }
+
+        @keyframes snowfall {
+            from { background-position: 0 0; }
+            to { background-position: 100px 500px; }
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width: 1100px) {
+            header {
+                padding: 0 4%;
+            }
+
+            nav {
+                gap: 13px;
+            }
+
+            nav a {
+                font-size: 11px;
+            }
+        }
+
+        @media(max-width: 850px) {
+            .menu-toggle {
+                display: block;
+            }
+
+            header {
+                min-height: 75px;
+            }
+
+            nav {
+                display: none;
+                position: absolute;
+                top: 75px;
+                left: 0;
+                right: 0;
+                padding: 25px;
+                background: #111a14;
+                border-bottom: 1px solid var(--line);
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0;
+            }
+
+            nav.active {
+                display: flex;
+            }
+
+            nav a {
+                padding: 14px 5px;
+                font-size: 14px;
+                border-bottom: 1px solid rgba(255,255,255,.05);
+            }
+
+            nav .cabinet-link {
+                margin-top: 12px;
+                text-align: center;
+            }
+
+            .hero {
+                min-height: 580px;
+                padding: 85px 7%;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
             .ai-home {
-                margin: 30px 15px;
-                padding: 30px 24px;
+                margin: 20px 18px 70px;
+                padding: 40px 28px;
+            }
+
+            .section {
+                padding: 75px 7%;
+            }
+        }
+
+        @media(max-width: 600px) {
+            .logo {
+                font-size: 19px;
+            }
+
+            .hero h1 {
+                font-size: 43px;
+            }
+
+            .hero-description {
+                font-size: 14px;
+            }
+
+            .buttons {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .ai-home {
                 flex-direction: column;
                 align-items: flex-start;
             }
-            .ai-icon { width: 80px; height: 80px; font-size: 35px; }
+
+            .ai-icon {
+                width: 85px;
+                height: 85px;
+                font-size: 34px;
+            }
+
+            .founder {
+                padding: 30px 22px;
+            }
+        }
+
+        @media(prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                scroll-behavior: auto !important;
+                transition-duration: .01ms !important;
+            }
         }
     </style>
 </head>
+
 <body>
 
-<header>
-    <a href="index.html" class="logo">ZAVYALOVA.</a>
+<div class="snow"></div>
+<div class="garland"></div>
 
-    <nav>
+<header>
+    <a href="index.html" class="logo">ZAVYALOVA<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Відкрити меню" aria-expanded="false">
+        ☰
+    </button>
+
+    <nav id="mainNav">
         <a href="index.html">Головна</a>
         <a href="about.html">Про школу</a>
         <a href="courses.html">Курси</a>
@@ -95,94 +612,175 @@
         <a href="pricing.html">Ціни</a>
         <a href="reviews.html">Відгуки</a>
         <a href="contacts.html">Контакти</a>
-        <a href="ai.html">🤖 AI-помічник</a>
+        <a href="ai.html">AI-помічник</a>
+        <a href="cabinet.html" class="cabinet-link">👤 Кабінет</a>
     </nav>
 </header>
 
-<section class="hero">
-    <div>
-        <p class="ai-label">ZAVYALOVA ENGLISH SCHOOL</p>
-        <h1>English opens a world of opportunities.</h1>
+<main>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="eyebrow">ZAVYALOVA ENGLISH SCHOOL · 2026</div>
+
+            <h1>
+                English opens a world of <span>opportunities.</span>
+            </h1>
+
+            <p class="hero-description">
+                Вивчайте англійську впевнено разом із Zavyalova English School.
+                Сучасна методика, підтримка викладачів та навчання,
+                яке відкриває нові можливості.
+            </p>
+
+            <div class="buttons">
+                <a href="registration.html" class="btn">
+                    Записатися на заняття →
+                </a>
+
+                <a href="courses.html" class="btn btn-outline">
+                    Переглянути курси
+                </a>
+            </div>
+
+            <p class="hero-note">
+                ✦ Your journey to confident English starts here.
+            </p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <div class="eyebrow">WHY CHOOSE US</div>
+            <h2>Чому обирають нас?</h2>
+            <p>
+                Ми створюємо комфортне середовище,
+                у якому англійська стає зрозумілою та цікавою.
+            </p>
+        </div>
+
+        <div class="cards">
+            <div class="card">
+                <div class="card-number">01 / METHOD</div>
+                <h3>Сучасна методика</h3>
+                <p>
+                    Практичне навчання, живе спілкування
+                    та використання англійської у реальному житті.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-number">02 / PERSONAL</div>
+                <h3>Індивідуальний підхід</h3>
+                <p>
+                    Програма навчання відповідно до ваших цілей,
+                    рівня знань та особистого темпу.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-number">03 / COMFORT</div>
+                <h3>Комфортне навчання</h3>
+                <p>
+                    Дружня атмосфера, підтримка викладачів
+                    та впевненість у власному результаті.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="ai-home">
+        <div class="ai-home-content">
+            <div class="eyebrow">YOUR PERSONAL AI ASSISTANT</div>
+
+            <h2>Не знаєте, з чого почати?</h2>
+
+            <p>
+                Наш AI-помічник допоможе визначити ваш рівень англійської,
+                дізнається про ваші цілі та порекомендує курс,
+                який найкраще вам підходить.
+            </p>
+
+            <a href="ai.html" class="btn">
+                Підібрати мій курс →
+            </a>
+        </div>
+
+        <div class="ai-icon">AI</div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <div class="eyebrow">OUR FOUNDER</div>
+            <h2>Засновниця школи</h2>
+        </div>
+
+        <div class="founder">
+            <div class="founder-icon">YZ</div>
+
+            <h3>Юлія Зав'ялова</h3>
+
+            <p>
+                Засновниця Zavyalova English School.
+                Створюємо простір, де англійська стає доступною,
+                цікавою та зрозумілою кожному.
+            </p>
+        </div>
+    </section>
+
+    <section class="final-cta">
+        <div class="eyebrow">START YOUR JOURNEY</div>
+
+        <h2>Готові почати навчання?</h2>
 
         <p>
-            Вивчайте англійську впевнено разом із
-            Zavyalova English School.
-            Навчання, яке відкриває нові можливості.
+            Зробіть перший крок до впевненої англійської вже сьогодні.
         </p>
 
         <a href="registration.html" class="btn">
             Записатися на заняття →
         </a>
+    </section>
 
-        <br>
-        <a href="ai.html" class="hero-ai-link">
-            🤖 Не знаєте, який курс обрати? Запитайте AI →
-        </a>
-    </div>
-</section>
-
-<section class="section">
-    <h2>Чому обирають нас?</h2>
-
-    <div class="cards">
-        <div class="card">
-            <h3>01. Сучасна методика</h3>
-            <p>Практичне навчання та живе спілкування англійською.</p>
-        </div>
-
-        <div class="card">
-            <h3>02. Індивідуальний підхід</h3>
-            <p>Програма навчання відповідно до ваших цілей та рівня знань.</p>
-        </div>
-
-        <div class="card">
-            <h3>03. Комфортне навчання</h3>
-            <p>Дружня атмосфера, підтримка викладачів та впевненість у результаті.</p>
-        </div>
-    </div>
-</section>
-
-<section class="ai-home">
-    <div class="ai-home-content">
-        <div class="ai-label">YOUR PERSONAL AI ASSISTANT</div>
-        <h2>Не знаєте, з чого почати?</h2>
-        <p>
-            Наш AI-помічник допоможе визначити ваш рівень англійської,
-            дізнається про ваші цілі та порекомендує курс,
-            який найкраще вам підходить.
-        </p>
-        <a href="ai.html" class="btn">Підібрати мій курс →</a>
-    </div>
-    <div class="ai-icon">AI</div>
-</section>
-
-<section class="section">
-    <h2>Засновниця школи</h2>
-
-    <div class="card">
-        <h3>Юлія Зав'ялова</h3>
-        <p>
-            Засновниця Zavyalova English School.
-            Створюємо простір, де англійська стає доступною,
-            цікавою та зрозумілою кожному.
-        </p>
-    </div>
-</section>
-
-<section class="section">
-    <h2>Готові почати навчання?</h2>
-    <p>Зробіть перший крок до впевненої англійської вже сьогодні.</p>
-    <br>
-    <a href="registration.html" class="btn">Записатися на заняття →</a>
-</section>
+</main>
 
 <footer>
-    <h2>ZAVYALOVA.</h2>
+    <h2>ZAVYALOVA<span>.</span></h2>
+
     <p>Zavyalova English School</p>
     <p>Founder: Юлія Зав'ялова</p>
+
+    <div class="footer-links">
+        <a href="about.html">Про школу</a>
+        <a href="courses.html">Курси</a>
+        <a href="contacts.html">Контакти</a>
+        <a href="cabinet.html">Особистий кабінет</a>
+    </div>
+
     <p>© 2026 Zavyalova English School. All rights reserved.</p>
 </footer>
 
+<script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mainNav = document.getElementById('mainNav');
+
+    menuToggle.addEventListener('click', () => {
+        const isOpen = mainNav.classList.toggle('active');
+
+        menuToggle.setAttribute('aria-expanded', isOpen);
+        menuToggle.textContent = isOpen ? '✕' : '☰';
+    });
+
+    mainNav.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            mainNav.classList.remove('active');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.textContent = '☰';
+        });
+    });
+</script>
+
 <script src="js/script.js"></script>
+
 </body>
 </html>

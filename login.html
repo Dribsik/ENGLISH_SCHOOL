@@ -1,0 +1,334 @@
+```html
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07140f">
+    <title>Вхід — Zavyalova English School</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'DM Sans', sans-serif;
+            background:
+                radial-gradient(circle at 15% 15%, rgba(194,160,91,.12), transparent 30%),
+                radial-gradient(circle at 85% 85%, rgba(22,92,62,.22), transparent 35%),
+                #07140f;
+            color: #f5f0e5;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .login-header {
+            padding: 25px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #d5b779;
+            text-decoration: none;
+            font-size: 23px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .back-link {
+            color: #c9c2b2;
+            text-decoration: none;
+            font-size: 14px;
+            transition: .2s;
+        }
+
+        .back-link:hover { color: #d9bb7d; }
+
+        .login-main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 35px 20px 65px;
+        }
+
+        .login-card {
+            width: 100%;
+            max-width: 440px;
+            padding: 45px 38px;
+            background: rgba(15, 34, 25, .88);
+            border: 1px solid rgba(210,180,120,.25);
+            border-radius: 24px;
+            box-shadow: 0 25px 80px rgba(0,0,0,.35);
+            backdrop-filter: blur(16px);
+            animation: appear .7s ease;
+        }
+
+        @keyframes appear {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .login-icon {
+            width: 65px;
+            height: 65px;
+            margin: 0 auto 22px;
+            border-radius: 20px;
+            display: grid;
+            place-items: center;
+            background: rgba(205,174,111,.12);
+            border: 1px solid rgba(205,174,111,.3);
+            font-size: 29px;
+        }
+
+        h1 {
+            margin: 0;
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 34px;
+            font-weight: 600;
+            color: #e5c98f;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #a9b3a9;
+            font-size: 14px;
+            margin: 12px 0 32px;
+            line-height: 1.6;
+        }
+
+        .field { margin-bottom: 20px; }
+
+        .field label {
+            display: block;
+            margin-bottom: 9px;
+            font-size: 13px;
+            color: #d8d1c2;
+            font-weight: 600;
+        }
+
+        .field input {
+            width: 100%;
+            padding: 15px 16px;
+            border: 1px solid rgba(210,190,150,.2);
+            border-radius: 12px;
+            outline: none;
+            background: #0a1c14;
+            color: #fff;
+            font: inherit;
+            font-size: 14px;
+            transition: .25s;
+        }
+
+        .field input:focus {
+            border-color: #c8a86d;
+            box-shadow: 0 0 0 3px rgba(200,168,109,.1);
+        }
+
+        .field input::placeholder { color: #657368; }
+
+        .password-wrap { position: relative; }
+
+        .password-wrap input { padding-right: 52px; }
+
+        .show-password {
+            position: absolute;
+            right: 13px;
+            top: 50%;
+            transform: translateY(-50%);
+            border: 0;
+            background: transparent;
+            color: #b9ae96;
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        .login-button {
+            width: 100%;
+            padding: 16px;
+            margin-top: 8px;
+            border: 0;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #d7bd83, #a9864d);
+            color: #172016;
+            font: inherit;
+            font-size: 15px;
+            font-weight: 800;
+            cursor: pointer;
+            transition: .25s;
+        }
+
+        .login-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(190,155,90,.2);
+        }
+
+        .message {
+            display: none;
+            margin-top: 17px;
+            padding: 12px;
+            border-radius: 10px;
+            font-size: 13px;
+            text-align: center;
+            line-height: 1.5;
+        }
+
+        .message.error {
+            display: block;
+            background: rgba(190,60,60,.12);
+            border: 1px solid rgba(220,90,90,.25);
+            color: #ffaaaa;
+        }
+
+        .register-text {
+            text-align: center;
+            margin-top: 27px;
+            color: #a9b3a9;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .register-text a {
+            color: #dfc18a;
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .register-text a:hover { text-decoration: underline; }
+
+        .login-footer {
+            text-align: center;
+            padding: 20px;
+            color: #718076;
+            font-size: 12px;
+        }
+
+        @media(max-width: 480px) {
+            .login-card { padding: 35px 23px; }
+            h1 { font-size: 29px; }
+            .login-header { padding: 20px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="login-header">
+    <a href="index.html" class="logo">ZAVYALOVA.</a>
+    <a href="index.html" class="back-link">← На головну</a>
+</header>
+
+<main class="login-main">
+    <section class="login-card">
+
+        <div class="login-icon">✦</div>
+
+        <h1>З поверненням!</h1>
+
+        <p class="subtitle">
+            Увійдіть до особистого кабінету<br>
+            Zavyalova English School
+        </p>
+
+        <form id="loginForm">
+
+            <div class="field">
+                <label for="email">Електронна пошта</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="example@gmail.com"
+                    autocomplete="email"
+                    required
+                >
+            </div>
+
+            <div class="field">
+                <label for="password">Пароль</label>
+
+                <div class="password-wrap">
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Введіть пароль"
+                        autocomplete="current-password"
+                        required
+                    >
+
+                    <button
+                        type="button"
+                        class="show-password"
+                        id="togglePassword"
+                        aria-label="Показати пароль"
+                    >◉</button>
+                </div>
+            </div>
+
+            <button type="submit" class="login-button">
+                УВІЙТИ В КАБІНЕТ →
+            </button>
+
+            <div class="message" id="loginMessage"></div>
+        </form>
+
+        <div class="register-text">
+            Ще не маєте облікового запису?<br>
+            <a href="registration.html">Залишити заявку на навчання</a>
+        </div>
+
+    </section>
+</main>
+
+<footer class="login-footer">
+    © 2026 Zavyalova English School · Усі права захищені
+</footer>
+
+<script>
+    const form = document.getElementById('loginForm');
+    const message = document.getElementById('loginMessage');
+    const passwordInput = document.getElementById('password');
+
+    document.getElementById('togglePassword').addEventListener('click', () => {
+        passwordInput.type =
+            passwordInput.type === 'password' ? 'text' : 'password';
+    });
+
+    form.addEventListener('submit', function(event) {
+        event.preventDefault();
+
+        const email = document.getElementById('email').value.trim().toLowerCase();
+        const password = passwordInput.value;
+
+        // Демонстраційний вхід: перевіряємо локальний профіль.
+        const profile = JSON.parse(
+            localStorage.getItem('zavyalovaProfile') || 'null'
+        );
+
+        if (!profile || !profile.email ||
+            profile.email.toLowerCase() !== email) {
+            message.textContent =
+                'Профіль із такою поштою не знайдено. Спочатку залиште заявку на навчання.';
+            message.className = 'message error';
+            return;
+        }
+
+        // У поточній системі заявки пароль не створюється.
+        message.textContent =
+            'Для цього профілю ще не налаштовано пароль. Потрібна справжня реєстрація та серверна авторизація.';
+        message.className = 'message error';
+    });
+</script>
+
+</body>
+</html>
+```
